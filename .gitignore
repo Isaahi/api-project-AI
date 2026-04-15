@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.env
+
+# Node.js
+node_modules/
+package-lock.json
+*.log
+
+# Next.js
+.next/
+built-assets/
+out/
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-*

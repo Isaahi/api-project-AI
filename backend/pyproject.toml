@@ -1,0 +1,13 @@
+[tool.poetry]
+name = "api-project-AI"
+version = "0.1.0"
+description = "Basic backend scaffold using FastAPI"
+
+[tool.poetry.dependencies]
+python = "^3.8"
+fastapi = "^0.78.0"
+uvicorn = "^0.18.0"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.backends.hatchback"
